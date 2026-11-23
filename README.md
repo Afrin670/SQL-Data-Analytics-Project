@@ -103,7 +103,7 @@ The docs directory contains supporting project materials:
 
 
 
- Hii ! I'm Afrin, I'm an aspiring Data Analyst/Business Analyst.This is my repo where i build DWH from scratch,used sql clean data organize and answer business question.
+ Hii ! I'm Afrin, I'm an aspiring Data Analyst/Business Analyst.This is my repo where i built DWH  from scratch,used sql clean data organize and answer business question.
 
  Thank You
 
