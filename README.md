@@ -16,13 +16,13 @@ answer business questions, identify trends, and create reporting views.
 ---
 # ✨ The project is ready to the  answer questions such as:
 ```
-    Which customers generate the most revenue?
-    Which products have the highest sales?
-    How do sales change over time?
-    Which categories contribute the largest share of total revenue?
-    How does current performance compare with previous periods?
-    What customer segments exist in the data?
-    Which products should receive more attention based on sales and performance?
+  1)  Which customers generate the most revenue?
+  2)  Which products have the highest sales?
+  3)  How do sales change over time?
+  4)  Which categories contribute the largest share of total revenue?
+  5)  How does current performance compare with previous periods?
+  6)  What customer segments exist in the data?
+  7)  Which products should receive more attention based on sales and performance?
 ```
 ----
 # The workflow progresses through:
